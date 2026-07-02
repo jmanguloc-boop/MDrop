@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/c/Users/Usuario nuevo/AppData/Local/Programs/Python/Python314/python.exe\" -m venv .venv)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet --upgrade pip)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet fastapi \"uvicorn[standard]\" pydantic pydantic-settings python-multipart httpx)",
+      "Bash(./.venv/Scripts/python.exe -c ' *)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet pytest pytest-asyncio)",
+      "Bash(./.venv/Scripts/python.exe -m pytest -q)",
+      "Bash(./.venv/Scripts/python.exe -m py_compile app/main.py app/api/routes/documents.py app/services/jobs.py app/services/extraction/*.py app/services/tokenization/*.py app/utils/files.py)",
+      "Bash(./.venv/Scripts/python.exe -m py_compile app/core/errors.py app/services/jobs.py app/services/optimization/*.py app/services/optimization/stages/*.py app/services/markdown/renderer.py app/api/routes/documents.py)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Skill(run)",
+      "Bash(find '/c/Users/Usuario nuevo/Desktop/MDrop' -maxdepth 2 -iname *.claude*)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet pymupdf pdfplumber python-docx openpyxl python-pptx beautifulsoup4)",
+      "Bash(./.venv/Scripts/python.exe -m py_compile app/services/extraction/*.py)",
+      "Bash(./.venv/Scripts/python.exe -c \"from app.main import app; print\\('app boots OK'\\)\")",
+      "Bash(./.venv/Scripts/python.exe -m py_compile app/core/errors.py app/utils/files.py app/api/routes/documents.py app/services/extraction/*.py)",
+      "Bash(grep -iE \"^\\(home|file-plus-2|history|layout-template|settings|menu|x|upload-cloud|zap|sparkles|lock\\)\\\\.js$\")"
+    ]
+  }
+}

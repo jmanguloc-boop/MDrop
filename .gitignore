@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Each app manages its own build artifacts, deps, and .env files:
+# see apps/web/.gitignore and apps/api/.gitignore
